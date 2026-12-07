@@ -3,7 +3,7 @@
 ## Active Technologies
 
 - Rust (edition 2024, minimum 1.86) + `haproxy-spoa-hub-plugin-api` 0.5
-  (hand-rolled `#[repr(C)]` vtable), `reqwest` with `rustls-tls`, `tokio`
+  (hand-rolled `#[repr(C)]` vtable), `reqwest` with `rustls`, `tokio`
   multi-thread runtime
 - Async dispatch lives on a dedicated tokio runtime stored in `OnceLock`;
   `process()` is synchronous (per the SPOA plugin contract) and
