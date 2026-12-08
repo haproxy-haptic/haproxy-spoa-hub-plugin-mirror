@@ -7,9 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-08
+
 ### Changed
 
 - HTTPS mirroring uses the aws-lc-rs crypto provider instead of ring, which rustls deprecated for lacking post-quantum key exchange.
+- Release builds use Rust 1.100.
 
 ## [0.6.1] - 2026-11-27
 
