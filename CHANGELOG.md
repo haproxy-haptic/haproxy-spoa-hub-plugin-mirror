@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- Update rustls-webpki to 0.103.17 and url to 2.5.9.
 - Update h2 to 0.4.16.
 
 ## [0.6.2] - 2026-12-08
